@@ -1,0 +1,5 @@
+sample.pack holds the introductions of 3,820 English Wikipedia articles on
+climate change, by the authors of Wikipedia, as packaged by Kiwix (June 2024,
+from github.com/openzim/zim-testing-suite). License: CC BY-SA 4.0,
+https://creativecommons.org/licenses/by-sa/4.0/ . The text was cut into
+passages and indexed; page layout, pictures and references were left out.

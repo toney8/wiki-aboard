@@ -1,0 +1,6 @@
+dist/
+*.pack
+*.partial
+/results-*.jsonl
+*.zim
+!testdata/fixture.zim

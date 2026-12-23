@@ -1,0 +1,14 @@
+wiki-aboard
+
+internal/textnorm/t2s.txt is derived from TSCharacters.txt of Open Chinese
+Convert (OpenCC), https://github.com/BYVoid/OpenCC, Copyright BYVoid and
+contributors, licensed under the Apache License 2.0
+(https://www.apache.org/licenses/LICENSE-2.0). Changes: only one-to-one
+character pairs are kept, with the first Simplified form of each.
+
+Library files (.pack) are made from Wikipedia, Wikivoyage and other wikis.
+Their text belongs to its authors and stays under its own license, usually
+CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). If you pass a
+.pack file on, name the source, link the license, say that the text was cut
+into passages, and keep the same license. The MIT license of this program does
+not cover that text.
