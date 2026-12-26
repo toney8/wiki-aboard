@@ -10,11 +10,12 @@ the phone.
 
 [中文安装步骤](docs/phone.zh.md) · [Phone setup](docs/phone.md) · [Design](docs/DESIGN.md) · [Evaluation](eval/README.md)
 
-> **Status:** early. It has run on one Android phone, with Gemma 4 E2B in
-> LocalMind and Termux side by side in split screen. The model, the search and
-> the library were all on the phone, with no cloud service. It worked in
-> airplane mode and after the screen was locked. With Termux in the background,
-> not in split screen, the connection often failed there.
+> **Status:** [v0.1.0](https://github.com/toney8/wiki-aboard/releases/tag/v0.1.0)
+> is the first release. So far it has been tested on one Android phone, with
+> Gemma 4 E2B in LocalMind and Termux side by side in split screen. The model,
+> the search and the library were all on the phone, with no cloud service. It
+> worked in airplane mode and after the screen was locked. With Termux in the
+> background, not in split screen, the connection often failed there.
 
 <img src="docs/images/phone-split-screen.jpg" width="320" alt="Split screen on an Android phone. Above, LocalMind answers a question about historical European cities after a search_wiki call. Below, Termux shows the server and the search, 6 passages in 108 ms.">
 
