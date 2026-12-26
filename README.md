@@ -10,8 +10,12 @@ the phone.
 
 [中文安装步骤](docs/phone.zh.md) · [Phone setup](docs/phone.md) · [Design](docs/DESIGN.md) · [Evaluation](eval/README.md)
 
-> **Status:** early. Tested on Linux, on x86-64 and on emulated ARM. Not yet
-> tested on a real phone or with a real model.
+> **Status:** early. It has run on one Android phone, with Gemma 4 E2B in
+> LocalMind and Termux side by side in split screen. With Termux in the
+> background the connection often failed there. Airplane mode and a locked
+> screen are not confirmed yet.
+
+<img src="docs/images/phone-split-screen.jpg" width="320" alt="Split screen on an Android phone. Above, LocalMind answers a question about historical European cities after a search_wiki call. Below, Termux shows the server and the search, 6 passages in 108 ms.">
 
 ## Quick start on Android
 
@@ -19,10 +23,12 @@ You need [Termux](https://github.com/termux/termux-app/releases) and a chat app
 that runs a model on the phone and speaks MCP, such as
 [LocalMind](https://github.com/abdulmominsakib/localmind).
 
-1. Unpack the release in Termux and run `./start.sh`. With no library yet, it
-   uses a small sample.
+1. Download `wiki-aboard-phone.tgz` from the
+   [latest release](https://github.com/toney8/wiki-aboard/releases/latest),
+   unpack it in Termux and run `./start.sh`. With no library yet, it uses a
+   small sample.
 2. In the chat app, add the MCP server `http://127.0.0.1:8642/mcp`.
-3. Turn on airplane mode and ask something.
+3. Put both apps in split screen and ask something.
 
 For your own library, put `.zim` files from
 [library.kiwix.org](https://library.kiwix.org) into the Downloads folder before
@@ -61,7 +67,8 @@ For apps that start MCP servers themselves, such as LM Studio:
 
 With 44 questions on 3,820 climate-change articles (introductions only), the
 answer was in the returned text for 43 at 900 tokens. Taking the top of the
-best article instead gave 39. A search took 2 to 3 ms on a 2.3 GHz Xeon.
+best article instead gave 39. A search took 2 to 3 ms on a 2.3 GHz Xeon. The
+one search in the screenshot took 108 ms on the phone, with 10,499 articles.
 
 The questions were written for this project, and this says nothing yet about how much better a
 model answers. [eval/README.md](eval/README.md) has the tables, the limits and

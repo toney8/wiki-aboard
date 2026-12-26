@@ -62,6 +62,11 @@ only and refuses requests with a foreign Host header, so a web page in the
 phone's browser cannot use it through DNS rebinding. `-stdio` is there for
 desktop apps and for chat apps with their own Linux.
 
+**Drop a leading program path.** Some Termux versions start programs through
+Android's linker64, and Go then sees the program's own path as the first
+argument. The first build stopped at that on a real phone and only printed its
+help. `dropLoaderArg` in `cmd/wiki-aboard` removes the path.
+
 **Let the model answer what the library does not have.** An empty result tells
 the model to say so, then to answer only what it is sure of. A plain "do not
 guess" could make it refuse questions it knows. The evaluation has general
