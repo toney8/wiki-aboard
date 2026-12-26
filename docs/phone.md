@@ -48,7 +48,8 @@ lose the network.
 6. **Test it.** Put LocalMind and Termux in split screen, then ask a question.
    Allow the tool call. Termux shows a `search_wiki` line for every lookup.
    In our test the model, the search and the library were all on the phone,
-   with no cloud service. Try it in airplane mode yourself before your trip.
+   with no cloud service, and it worked in airplane mode. Try that on your
+   phone too, before your trip.
 
 Next time, open Termux and run `cd wiki-aboard && ./start.sh`.
 
@@ -65,7 +66,12 @@ Termux in the background to save power, but we have not proven that.
   and lock both apps in the list of recent apps. If Termux's notification
   offers "Acquire wakelock", tap it. Names differ between phones.
 
-We have not confirmed yet that it keeps running with the screen locked.
+We have not confirmed yet that it keeps running with the screen locked. If the
+server has stopped after the screen was off, run it again in Termux:
+
+```sh
+cd ~/wiki-aboard && ./start.sh
+```
 
 ## If something is wrong
 

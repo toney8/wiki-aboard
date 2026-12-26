@@ -12,9 +12,9 @@ the phone.
 
 > **Status:** early. It has run on one Android phone, with Gemma 4 E2B in
 > LocalMind and Termux side by side in split screen. The model, the search and
-> the library were all on the phone, with no cloud service. With Termux in the
-> background the connection often failed there. Airplane mode and a locked
-> screen are not confirmed yet.
+> the library were all on the phone, with no cloud service, and it worked in
+> airplane mode. With Termux in the background the connection often failed
+> there. A locked screen is not confirmed yet.
 
 <img src="docs/images/phone-split-screen.jpg" width="320" alt="Split screen on an Android phone. Above, LocalMind answers a question about historical European cities after a search_wiki call. Below, Termux shows the server and the search, 6 passages in 108 ms.">
 
