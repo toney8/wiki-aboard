@@ -34,7 +34,18 @@ Get .zim files from https://library.kiwix.org (choose "nopic").
 Add -h to a command for its options.
 `
 
+// dropLoaderArg removes the program's own path from in front of the command.
+// Some Termux versions start programs through Android's linker64, and Go then
+// sees that path as the first argument. No command contains a slash.
+func dropLoaderArg(args []string) []string {
+	if len(args) > 1 && strings.Contains(args[1], "/") {
+		return args[1:]
+	}
+	return args
+}
+
 func main() {
+	os.Args = dropLoaderArg(os.Args)
 	if len(os.Args) < 2 {
 		fmt.Fprint(os.Stderr, usage)
 		os.Exit(2)
