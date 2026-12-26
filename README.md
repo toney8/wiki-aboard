@@ -11,7 +11,8 @@ the phone.
 [中文安装步骤](docs/phone.zh.md) · [Phone setup](docs/phone.md) · [Design](docs/DESIGN.md) · [Evaluation](eval/README.md)
 
 > **Status:** early. It has run on one Android phone, with Gemma 4 E2B in
-> LocalMind and Termux side by side in split screen. With Termux in the
+> LocalMind and Termux side by side in split screen. The model, the search and
+> the library were all on the phone, with no cloud service. With Termux in the
 > background the connection often failed there. Airplane mode and a locked
 > screen are not confirmed yet.
 

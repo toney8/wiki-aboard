@@ -41,7 +41,8 @@
 
    然后新建一个聊天。
 6. **测试。** 把 LocalMind 和 Termux 分屏显示，问一个问题，并允许它调用工具。每查一次，
-   Termux 里会出现一行 `search_wiki`。出发前再打开飞行模式试一次。
+   Termux 里会出现一行 `search_wiki`。我们测试时，模型、检索和资料库都在手机上运行，没有
+   使用云服务。出发前，请自己打开飞行模式再试一次。
 
 以后再用时，打开 Termux 运行 `cd wiki-aboard && ./start.sh`。
 

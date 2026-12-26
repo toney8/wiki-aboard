@@ -47,7 +47,8 @@ lose the network.
    Start a new chat.
 6. **Test it.** Put LocalMind and Termux in split screen, then ask a question.
    Allow the tool call. Termux shows a `search_wiki` line for every lookup.
-   Then try it in airplane mode, before your trip.
+   In our test the model, the search and the library were all on the phone,
+   with no cloud service. Try it in airplane mode yourself before your trip.
 
 Next time, open Termux and run `cd wiki-aboard && ./start.sh`.
 
