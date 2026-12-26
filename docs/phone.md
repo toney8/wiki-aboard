@@ -66,8 +66,10 @@ Termux in the background to save power, but we have not proven that.
   and lock both apps in the list of recent apps. If Termux's notification
   offers "Acquire wakelock", tap it. Names differ between phones.
 
-We have not confirmed yet that it keeps running with the screen locked. If the
-server has stopped after the screen was off, run it again in Termux:
+## After the screen was locked
+
+On the phone we tried, it still worked after the screen was locked. Other
+phones may stop it. If the server has stopped, run it again in Termux:
 
 ```sh
 cd ~/wiki-aboard && ./start.sh
